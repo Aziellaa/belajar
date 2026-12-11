@@ -1,0 +1,3 @@
+# belajar
+
+nyobaa, belajar tipis
